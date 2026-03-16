@@ -1,5 +1,5 @@
-Bob Baker
-Bill Smith
-Sarah Mill
-Steve Miller
-Anna Cobbler
+Bob Baker -M -38
+Bill Smith -M -59
+Sarah Mill -F -22
+Steve Miller -M -71
+Anna Cobbler -F -45
