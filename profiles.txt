@@ -4,3 +4,5 @@ Sarah Mill -F -22
 Steve Miller -M -71
 Anna Cobbler -F - 43
 Bruce Wayne - M - 40
+Aquaman - M - 40
+Perter Parker - M - 18
